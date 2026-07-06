@@ -1,8 +1,8 @@
-# 🚍 SchoolBus Transport Hub
+#  SchoolBus Transport Hub
 
 A real-time school bus fleet management dashboard built with React, TypeScript, and Vite. Monitor live trips, track attendance, manage students/drivers/vehicles/routes, and view an interactive fleet map — all in one place.
 
-## ✨ Features
+##  Features
 
 - **Live Dashboard** — Real-time stats, attendance bar, and live trip tracker with auto-updating every 3s
 - **Interactive Map** — Leaflet-powered map with school marker, bus markers, and route polylines
